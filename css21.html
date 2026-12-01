@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .parent{
+        height: 150px;
+        width: 150px;
+        background-color: brown;
+        border: 2px solid black;
+        /* transform: rotate3d(6,3,3,134deg); */
+        color: white;
+        margin-left: 150px;
+        margin-top:150px ;
+        margin-right: 100px;
+        perspective: 100px;
+    }
+    .child{
+        height: 150px;
+        width: 150px;
+        background-color: grey;
+        transform: rotateX(90deg);
+
+    }
+    
+</style>
+<body>
+
+    <div class="parent">
+        div cricle
+        <div class="child">
+            second div , <br>
+            which is a child
+        </div>
+    </div>
+
+</body>
+</html>
